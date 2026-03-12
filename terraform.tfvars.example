@@ -1,0 +1,31 @@
+# ============================================
+# Copia este archivo a terraform.tfvars y rellena los valores
+# ============================================
+
+# Las credenciales se leen automáticamente de ~/.oci/config
+# (configurado con: oci setup config)
+
+# Perfil a usar de ~/.oci/config (opcional, DEFAULT por defecto)
+# oci_profile = "DEFAULT"
+
+# Región (Free Tier disponible en todas las regiones)
+region = "eu-madrid-1"
+
+# Compartment donde crear los recursos
+compartment_ocid = "ocid1.compartment.oc1..aaaaaaaaxxxxxxxx"
+
+# Clave SSH pública para acceder a las VMs
+ssh_public_key = "ssh-rsa AAAAB3NzaC1yc2EAAA... tu_email@example.com"
+
+# Configuración de red (opcional, valores por defecto ya configurados)
+# vcn_1_cidr    = "10.0.0.0/16"
+# vcn_2_cidr    = "10.1.0.0/16"
+# subnet_1_cidr = "10.0.1.0/24"
+# subnet_2_cidr = "10.1.1.0/24"
+
+# Shape de instancia Free Tier
+# instance_shape = "VM.Standard.E2.1.Micro"  # AMD - 1 OCPU, 1 GB RAM
+# instance_shape = "VM.Standard.A1.Flex"     # ARM - hasta 4 OCPUs, 24 GB RAM (Free Tier)
+
+# Availability Domain (dejar vacío para usar el primero)
+# availability_domain = ""
